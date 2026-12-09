@@ -42,18 +42,7 @@
   .old-price { font-size: 13.5px; color: #6B625B; text-decoration: line-through; }
   .new-price { font-size: 20px; font-weight: 800; color: #1D493D; margin-top: 2px; }
   .save-pill { display: inline-block; background: #5E7C60; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-top: 5px; }
-  .hotmart-widget-slot { min-height: 24px; margin: 12px 0; }
-  .preview-actions { border: 1.5px dashed #C85A32; border-radius: 12px; padding: 12px; background: #FFFBF7; text-align: center; }
-  .preview-note { font-size: 11px; color: #8C3A1E; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.4px; }
-  .btn-yes {
-    display: block; width: 100%; background: #C85A32; color: #FFFFFF; border: none; border-radius: 10px;
-    padding: 14px 12px; font-size: 15px; font-weight: 800; text-decoration: none; cursor: pointer;
-    box-shadow: 0 4px 14px rgba(200, 90, 50, 0.28);
-  }
-  .btn-no {
-    display: inline-block; margin-top: 12px; font-size: 13px; color: #6B625B; text-decoration: underline;
-    background: none; border: none; cursor: pointer;
-  }
+  .hotmart-widget-slot { min-height: 80px; margin: 14px 0; text-align: center; }
   .steps-list { list-style: none; margin: 14px 0; }
   .steps-list li {
     display: flex; align-items: flex-start; gap: 10px;
@@ -104,16 +93,17 @@
         <span class="save-pill">Agregado automático con 1 clic</span>
       </div>
 
-      <div id="hotmart-sales-funnel" class="hotmart-widget-slot">
-        <!-- PEGAR AQUÍ EL CÓDIGO DEL WIDGET FUNIL DE VENTAS 1-CLICK DE HOTMART (PASO DOWNSELL) -->
-      </div>
+      <div class="hotmart-widget-slot">
+<!-- HOTMART - Sales Funnel Widget -->
+<!--- sales funnel container --->
+<div id="hotmart-sales-funnel"></div>
 
-      <div id="widget-preview-fallback" class="preview-actions">
-        <div class="preview-note">Vista previa botones Widget Hotmart (se oculta al pegar el script oficial)</div>
-        <button type="button" class="btn-yes">SÍ, SUMAR SOLO EL FICHERO DE FIESTAS POR US$ 9,90</button>
-        <div>
-          <button type="button" class="btn-no">No gracias, ir directo a mi página de acceso.</button>
-        </div>
+<!--- script load and setup --->
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+</script>
+<!-- HOTMART - Sales Funnel Widget -->
       </div>
     </section>
 
@@ -121,19 +111,5 @@
       Acervo Prático · Colección Infantil. Acceso digital inmediato descargable e imprimible con garantía de 7 días.
     </footer>
   </main>
-  
-<script>
-  (function() {
-    var slot = document.getElementById('hotmart-sales-funnel');
-    var preview = document.getElementById('widget-preview-fallback');
-    if (slot && preview) {
-      var hasHotmartCode = slot.querySelector('script, iframe, button, a');
-      if (hasHotmartCode) {
-        preview.style.display = 'none';
-      }
-    }
-  })();
-</script>
-
 </body>
 </html>
