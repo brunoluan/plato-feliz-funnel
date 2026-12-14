@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sistema Plato Feliz BLW™ | +150 Recetas Blandas y Menús Imprimibles (6m a 5 años)</title>
+  <meta name="description" content="+150 recetas blandas por etapa (6m a 5 años), 5 semanas de menús imprimibles para tu nevera y 2 guías prácticas de regalo.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background: #FAF6F0;
+      color: #1F1B18;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    .top-bar {
+      background: #241F1C;
+      color: #FDE68A;
+      text-align: center;
+      padding: 9px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.45px;
+      border-bottom: 3px solid #C85A32;
+    }
+    .container {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 14px 14px 90px 14px;
+    }
+    .hero-card {
+      background: #FFFFFF;
+      border: 1px solid #E2D6C8;
+      border-radius: 18px;
+      padding: 16px 15px 18px;
+      box-shadow: 0 10px 28px rgba(31, 27, 24, 0.06);
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: #FDF1EC;
+      color: #A84420;
+      border: 1px solid #F2CABD;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 24px;
+      line-height: 1.18;
+      font-weight: 900;
+      color: #1F1B18;
+      margin-bottom: 9px;
+      letter-spacing: -0.3px;
+    }
+    h1 span { color: #C85A32; }
+    .hero-sub {
+      font-size: 15px;
+      color: #4E463F;
+      margin-bottom: 13px;
+      line-height: 1.44;
+    }
+    .hero-visual {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #E2D6C8;
+      margin-bottom: 14px;
+      background: #FAF6F0;
+    }
+    .hero-visual img {
+      width: 100%;
+      aspect-ratio: 720 / 360;
+      object-fit: cover;
+    }
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 56px;
+      padding: 14px 18px;
+      background: #1F6E50;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(31, 110, 80, 0.28);
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    .cta-btn:active { transform: scale(0.99); background: #185840; }
+    .micro-trust {
+      margin-top: 9px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: #5C534C;
+    }
+    .section {
+      background: #FFFFFF;
+      border: 1px solid #E2D6C8;
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 6px 20px rgba(31, 27, 24, 0.04);
+      margin-bottom: 18px;
+    }
+    .sec-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #C85A32;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 5px;
+    }
+    h2 {
+      font-size: 21px;
+      line-height: 1.24;
+      font-weight: 900;
+      color: #1F1B18;
+      margin-bottom: 12px;
+    }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .pain-card {
+      background: #FAF6F0;
+      border: 1px solid #E2D6C8;
+      border-left: 5px solid #C85A32;
+      border-radius: 12px;
+      padding: 13px 14px;
+    }
+    .pain-card h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #1F1B18;
+      margin-bottom: 4px;
+    }
+    .pain-card p {
+      font-size: 14px;
+      color: #4E463F;
+      line-height: 1.44;
+    }
+    .preview-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .preview-card {
+      background: #FAF6F0;
+      border: 1px solid #E2D6C8;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .preview-head {
+      padding: 12px 14px 10px;
+      border-bottom: 1px solid #E2D6C8;
+      background: #FFFFFF;
+    }
+    .preview-badge {
+      display: inline-block;
+      background: #1F6E50;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    .preview-badge.terracotta { background: #C85A32; }
+    .preview-head h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #1F1B18;
+      margin-bottom: 3px;
+    }
+    .preview-head p {
+      font-size: 13.5px;
+      color: #4E463F;
+      line-height: 1.4;
+    }
+    .preview-img-wrap {
+      padding: 10px;
+      background: #F4ECE1;
+    }
+    .preview-img-wrap img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid #D7C8B6;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    .safety-box {
+      margin-top: 14px;
+      background: #FDFBF7;
+      border: 1.5px solid #E2D6C8;
+      border-radius: 14px;
+      padding: 13px;
+    }
+    .safety-box h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #1F1B18;
+      margin-bottom: 6px;
+    }
+    .safety-box p {
+      font-size: 13.5px;
+      color: #4E463F;
+      margin-bottom: 10px;
+      line-height: 1.42;
+    }
+    .safety-box img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid #DDD0C0;
+    }
+    .safety-note {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: #5C534C;
+    }
+    .creator-wrap {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .creator-wrap img {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #C85A32;
+      flex-shrink: 0;
+    }
+    .creator-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: #8C3A1E;
+      margin-bottom: 2px;
+    }
+    .creator-role {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #5C534C;
+      margin-bottom: 8px;
+    }
+    .creator-text {
+      font-size: 14px;
+      color: #3D3631;
+      line-height: 1.48;
+      margin-bottom: 8px;
+    }
+    .creator-disclaimer {
+      font-size: 12px;
+      color: #6B625B;
+    }
+    .offer-card {
+      background: #FFFFFF;
+      border: 2px solid #1F6E50;
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 12px 30px rgba(31, 110, 80, 0.10);
+      margin-bottom: 18px;
+    }
+    .offer-list {
+      list-style: none;
+      margin: 12px 0 16px;
+      display: grid;
+      gap: 9px;
+    }
+    .offer-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 14.5px;
+      color: #241F1C;
+      line-height: 1.4;
+    }
+    .chk {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #E6F4EE;
+      color: #1F6E50;
+      font-weight: 900;
+      font-size: 13px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .price-box {
+      background: #EDF5F0;
+      border: 1.5px solid #96C5AF;
+      border-radius: 14px;
+      padding: 15px 14px;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .price-before {
+      font-size: 13.5px;
+      color: #5C534C;
+      text-decoration: line-through;
+    }
+    .price-now {
+      font-size: 24px;
+      font-weight: 900;
+      color: #16523B;
+      margin: 4px 0;
+      line-height: 1.15;
+    }
+    .price-note {
+      font-size: 12.5px;
+      color: #3D5247;
+      font-weight: 600;
+    }
+    .guarantee-box {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #FAF6F0;
+      border: 1px solid #E2D6C8;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .guarantee-box img {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+    .guarantee-box strong {
+      display: block;
+      font-size: 14.5px;
+      color: #1F1B18;
+      margin-bottom: 3px;
+    }
+    .guarantee-box p {
+      font-size: 13px;
+      color: #4E463F;
+      line-height: 1.4;
+    }
+    details {
+      border: 1px solid #E2D6C8;
+      border-radius: 12px;
+      background: #FAF6F0;
+      padding: 12px 14px;
+      margin-bottom: 9px;
+    }
+    details:last-child { margin-bottom: 0; }
+    summary {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #1F1B18;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 800;
+      color: #C85A32;
+      flex-shrink: 0;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: #4E463F;
+      line-height: 1.45;
+    }
+    .legal-footer {
+      text-align: center;
+      font-size: 11.5px;
+      color: #6B625B;
+      line-height: 1.45;
+      padding: 6px 8px 18px;
+    }
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid #DED0BF;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
+      padding: 9px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 50;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(100%);
+      transition: transform 0.2s ease, opacity 0.2s ease, visibility 0.2s ease;
+    }
+    .sticky-bar.visible {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .sticky-info {
+      font-size: 12.5px;
+      line-height: 1.2;
+      color: #1F1B18;
+    }
+    .sticky-info strong {
+      display: block;
+      font-size: 15px;
+      color: #16523B;
+      font-weight: 900;
+    }
+    .sticky-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #1F6E50;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 11px 16px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 22px 20px 96px; }
+      .hero-card { padding: 26px 26px 24px; }
+      h1 { font-size: 31px; }
+      .hero-sub { font-size: 16px; }
+      .section, .offer-card { padding: 24px 24px; }
+      .pain-grid { grid-template-columns: repeat(3, 1fr); }
+      .preview-list { grid-template-columns: repeat(2, 1fr); }
+      .sticky-bar { justify-content: center; gap: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">PARA MAMÁS DE BEBÉS Y NIÑOS DE 6M A 5 AÑOS · ACCESO DIGITAL INMEDIATO</div>
+
+  <main class="container">
+    <section class="hero-card">
+      <div class="eyebrow">Sistema Plato Feliz BLW™</div>
+      <h1>Resuelve qué cocinar en <span>15 min</span> y ofrece cada comida con calma y textura segura</h1>
+      <p class="hero-sub">
+        +150 recetas blandas por etapa (6m a 5 años), 5 semanas de menús imprimibles para tu nevera y 2 guías prácticas de regalo, con ingredientes que ya tienes en casa.
+      </p>
+
+      <div class="hero-visual">
+        <img src="assets/hero-pack.jpg" alt="Valeria Méndez y vistas previas reales del Sistema Plato Feliz BLW">
+      </div>
+
+      <a class="cta-btn cta-checkout" href="https://pay.hotmart.com/J108869951J?checkoutMode=10">
+        Quiero mi acceso inmediato por US$ 7,90 →
+      </a>
+      <p class="micro-trust">Pago único · Tu moneda local se calcula sola en Hotmart · Garantía 7 días</p>
+    </section>
+
+    <section class="section">
+      <div class="sec-tag">Pensado para la vida real</div>
+      <h2>Si pasas por alguno de estos momentos en tu cocina, esto es para ti</h2>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <h3>¿Dudas si el corte o la textura son seguros?</h3>
+          <p>Cada receta indica la textura exacta por edad (6-8m, 9-11m, 12m+) y la prueba práctica de aplastar entre dos dedos.</p>
+        </div>
+        <div class="pain-card">
+          <h3>¿Cocinaste aparte y lo tiró al piso?</h3>
+          <p>Formatos blandos que sí pueden agarrar solos con sus manos, libres de azúcar añadida y con ingredientes cotidianos.</p>
+        </div>
+        <div class="pain-card">
+          <h3>¿Mediodía encima frente a la nevera?</h3>
+          <p>Pegas tu lámina semanal en la cocina y ya sabes qué preparar de lunes a domingo sin improvisar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-tag">Transparencia total antes de pagar</div>
+      <h2>Mira por dentro las páginas reales que recibes hoy</h2>
+      <div class="preview-list">
+        <article class="preview-card">
+          <div class="preview-head">
+            <span class="preview-badge">GUÍA PRINCIPAL · 50 PÁGINAS</span>
+            <h3>1. Fichero Visual (+150 Recetas Blandas)</h3>
+            <p>Desayunos, almuerzos, meriendas y cenas de 10 a 20 min clasificadas de 6 meses a 5 años, con textura exacta paso a paso.</p>
+          </div>
+          <div class="preview-img-wrap">
+            <img src="assets/preview-recetas.jpg" alt="Página interior real de recetas del Fichero Visual">
+          </div>
+        </article>
+
+        <article class="preview-card">
+          <div class="preview-head">
+            <span class="preview-badge">LISTO PARA IMPRIMIR · 14 PÁGINAS</span>
+            <h3>2. Kit Imprimible "Menú Listo"</h3>
+            <p>5 semanas completas de lunes a domingo para pegar en tu nevera + listas de compras por pasillo con casillas.</p>
+          </div>
+          <div class="preview-img-wrap">
+            <img src="assets/preview-menu.jpg" alt="Página interior real de menú semanal del Kit Imprimible">
+          </div>
+        </article>
+
+        <article class="preview-card">
+          <div class="preview-head">
+            <span class="preview-badge terracotta">BONO #1 INCLUIDO HOY</span>
+            <h3>3. Tablero de los Primeros 30 Días</h3>
+            <p>Qué presentar del día 1 al 30 desde los 6 meses, cortes seguros iniciales y orden práctico para probar alérgenos.</p>
+          </div>
+          <div class="preview-img-wrap">
+            <img src="assets/preview-tablero.jpg" alt="Página interior real del Tablero Primeros 30 Días">
+          </div>
+        </article>
+
+        <article class="preview-card">
+          <div class="preview-head">
+            <span class="preview-badge terracotta">BONO #2 INCLUIDO HOY</span>
+            <h3>4. Tabla de Sustituciones + Glosario</h3>
+            <p>Reemplazos 1 a 1 económicos para huevo, lácteos o ingredientes caros + equivalencias en 10 países hispanos.</p>
+          </div>
+          <div class="preview-img-wrap">
+            <img src="assets/preview-sustituciones.jpg" alt="Página interior real de la Tabla de Sustituciones">
+          </div>
+        </article>
+      </div>
+
+      <div class="safety-box">
+        <h3>Claridad en cortes y texturas desde el primer bocado</h3>
+        <p>
+          Cada receta del sistema y el Tablero 30 Días detallan la textura adecuada para tu bebé según su etapa y cómo hacer la prueba entre dos dedos antes de servir.
+        </p>
+        <img src="assets/cortes-comparativo.jpg" alt="Comparativo de corte seguro para bebé de 6 a 12 meses">
+        <p class="safety-note">
+          ¿Quieres también láminas paso a paso para +60 alimentos específicos y mapa de 9 alérgenos? Podrás sumar el <strong>Atlas Visual Anti-Ahogo</strong> dentro del mismo pedido con precio especial en el siguiente paso.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-tag">Quién armó esta colección</div>
+      <div class="creator-wrap">
+        <img src="assets/valeria-avatar.jpg" alt="Valeria Méndez">
+        <div>
+          <div class="creator-name">Valeria Méndez</div>
+          <div class="creator-role">Cocina Infantil Práctica · Editorial Prisma</div>
+          <p class="creator-text">
+            "Armé el Sistema Plato Feliz BLW™ pensando en las tardes reales en que llegas cansada, abres la nevera y solo tienes 15 minutos para preparar algo nutritivo, blando y seguro para tu pequeño. Sin complicaciones ni ingredientes difíciles de conseguir."
+          </p>
+          <p class="creator-disclaimer">
+            Material educativo culinario práctico para consultar en tu celular o imprimir en casa; no sustituye la consulta con tu pediatra.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer-card">
+      <div class="sec-tag">Acceso digital completo hoy</div>
+      <h2>Todo lo que descargas al instante con tu acceso</h2>
+      <ul class="offer-list">
+        <li><span class="chk">&#10003;</span><span><strong>Fichero Visual (+150 Recetas Blandas):</strong> desayunos, almuerzos y meriendas de 6m a 5 años en 10 a 20 min.</span></li>
+        <li><span class="chk">&#10003;</span><span><strong>Kit Imprimible "Menú Listo":</strong> 5 semanas armadas para la nevera + listas de súper por pasillo.</span></li>
+        <li><span class="chk">&#10003;</span><span><strong>Bono #1 incluido:</strong> Tablero de los Primeros 30 Días con progresión guiada y alérgenos.</span></li>
+        <li><span class="chk">&#10003;</span><span><strong>Bono #2 incluido:</strong> Tabla Maestra de Sustituciones y Glosario Pan-Hispánico (10 países).</span></li>
+      </ul>
+
+      <div class="price-box">
+        <div class="price-before">Valor individual de las 4 guías: US$ 24,00</div>
+        <div class="price-now">Hoy por solo US$ 7,90</div>
+        <div class="price-note">Pago único · Hotmart convierte automáticamente a MXN, COP, CLP, PEN, EUR o tu moneda local</div>
+      </div>
+
+      <a class="cta-btn cta-checkout" href="https://pay.hotmart.com/J108869951J?checkoutMode=10">
+        Descargar Sistema Plato Feliz BLW™ ahora →
+      </a>
+
+      <div class="guarantee-box">
+        <img src="assets/selo-garantia.png" alt="Garantía Total de 7 días">
+        <div>
+          <strong>Garantía incondicional de 7 días</strong>
+          <p>Pruébalo en tu cocina durante una semana. Si sientes que no facilita tus comidas diarias, pides el reembolso total directamente en Hotmart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-tag">Dudas frecuentes</div>
+      <h2>Preguntas antes de descargar</h2>
+
+      <details>
+        <summary>¿Cómo recibo el material después de comprar?</summary>
+        <p>En cuanto Hotmart confirma tu pago, recibes un correo automático con tu acceso personal a Hotmart Club y tus guías digitales en alta calidad para leer en tu celular o imprimir en casa.</p>
+      </details>
+
+      <details>
+        <summary>¿Sirve si mi bebé tiene 6 meses o ya tiene 2 a 4 años?</summary>
+        <p>Sí. Las recetas y láminas están separadas por etapas claras (6 a 8 meses, 9 a 11 meses, 12 a 24 meses y 2 a 5 años) para que adaptes la textura y presentación a la edad actual de tu hijo.</p>
+      </details>
+
+      <details>
+        <summary>¿Necesito ingredientes especiales o caros?</summary>
+        <p>No. Usamos alimentos cotidianos de supermercado o mercado local. Además, el Bono #2 te da sustituciones económicas 1 a 1 y un glosario con el nombre exacto de cada ingrediente en 10 países hispanos.</p>
+      </details>
+
+      <details>
+        <summary>¿Cómo pago si vivo en México, Colombia, Chile, Perú u otro país?</summary>
+        <p>Al tocar el botón irás al pago seguro de Hotmart. Allí seleccionas tu país y la plataforma convierte el monto automáticamente a tu moneda local con los métodos disponibles en tu región (tarjeta, PayPal o opciones locales habilitadas).</p>
+      </details>
+
+      <details>
+        <summary>¿Cómo funciona la garantía de 7 días?</summary>
+        <p>Tienes 7 días completos desde tu compra para descargar, revisar e incluso imprimir tus menús. Si no cumple tus expectativas, solicitas tu devolución del 100% desde tu comprobante de Hotmart.</p>
+      </details>
+    </section>
+
+    <footer class="legal-footer">
+      Sistema Plato Feliz BLW™ · Editorial Prisma · Acceso digital inmediato en Hotmart.<br>
+      Material educativo culinario; no sustituye la orientación individual de tu pediatra.
+    </footer>
+  </main>
+
+  <div id="stickyBar" class="sticky-bar">
+    <div class="sticky-info">
+      Acceso inmediato · 7 días garantía
+      <strong>US$ 7,90 pago único</strong>
+    </div>
+    <a class="sticky-cta cta-checkout" href="https://pay.hotmart.com/J108869951J?checkoutMode=10">
+      Ir al acceso →
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // Coloca aquí el ID numérico de tu Pixel PX_ES_Maternidad si deseas medir ViewContent en esta página
+      var META_PIXEL_ID = "";
+      var BASE_CHECKOUT = "https://pay.hotmart.com/J108869951J";
+
+      function buildCheckoutHref() {
+        var incoming = new URLSearchParams(window.location.search);
+        var out = new URLSearchParams();
+        out.set("checkoutMode", "10");
+
+        var sck = incoming.get("sck");
+        if (sck) {
+          sck = sck.replace(/_/g, "-").trim().slice(0, 30);
+          if (sck) out.set("sck", sck);
+        }
+
+        var passthrough = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "xcod"];
+        for (var i = 0; i < passthrough.length; i++) {
+          var k = passthrough[i];
+          var v = incoming.get(k);
+          if (v) out.set(k, v);
+        }
+        return BASE_CHECKOUT + "?" + out.toString();
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        var finalHref = buildCheckoutHref();
+        var links = document.querySelectorAll(".cta-checkout");
+        for (var i = 0; i < links.length; i++) {
+          links[i].setAttribute("href", finalHref);
+        }
+
+        var sticky = document.getElementById("stickyBar");
+        if (sticky) {
+          window.addEventListener("scroll", function () {
+            if (window.scrollY > 420) sticky.classList.add("visible");
+            else sticky.classList.remove("visible");
+          }, { passive: true });
+        }
+
+        if (META_PIXEL_ID && /^[0-9]+$/.test(META_PIXEL_ID)) {
+          !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+          n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+          n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+          t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+          document,'script','https://connect.facebook.net/en_US/fbevents.js');
+          fbq('init', META_PIXEL_ID);
+          fbq('track', 'PageView');
+          fbq('track', 'ViewContent', { content_name: 'Sistema Plato Feliz BLW', value: 7.90, currency: 'USD' });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
