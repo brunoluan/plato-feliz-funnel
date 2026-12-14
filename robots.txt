@@ -1,2 +1,13 @@
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Facebot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
 User-agent: *
-Disallow: /
+Disallow: /upsell-coleccion-mama-tranquila.html
+Disallow: /downsell-fiestas-sin-azucar.html
+Disallow: /gracias.html
